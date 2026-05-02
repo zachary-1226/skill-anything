@@ -1,0 +1,8 @@
+[project]
+name = "skill-anything"
+version = "1.0.0"
+description = "Making ANY Software Skill-Native"
+authors = [
+    { name = "Zachary" }
+]
+dependencies = []

@@ -1,0 +1,9 @@
+{
+  "name": "skill-anything",
+  "version": "1.0.0",
+  "description": "Making ANY Software Skill-Native",
+  "author": "Zachary",
+  "scripts": {
+    "start": "python main_app.py"
+  }
+}
